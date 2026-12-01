@@ -8,10 +8,10 @@
 
 **Deterministic bio-avionics for human spaceflight: Digital Twin • Autonomous CDSS • Closed-Loop Countermeasures**
 
-[![Safety Target](https://img.shields.io/badge/Safety_Target-RTCA_DO--178C_Level_C-b91c1c?style=for-the-badge)](#-verification--safety-philosophy)
+[![Safety Target](https://img.shields.io/badge/Safety_Target-RTCA_DO--178C_-b91c1c?style=for-the-badge)](#-verification--safety-philosophy)
 [![Bounds](https://img.shields.io/badge/Physiological_Bounds-NASA--STD--3001-111827?style=for-the-badge)](#-verification--safety-philosophy)
 [![Core](https://img.shields.io/badge/Core-In--Silico_Digital_Twin-b91c1c?style=for-the-badge)](#-product-1--in-silico-human-digital-twin-core)
-[![Division](https://img.shields.io/badge/Division-JCC_Campus_3-111827?style=for-the-badge)](#-about)
+[![Domain](https://img.shields.io/badge/Domain-Bioastronautics-111827?style=for-the-badge)](#-mission-mandate)
 [![Status](https://img.shields.io/badge/R%26D-Stealth_Active-b91c1c?style=for-the-badge)](#-roadmap)
 
 [Mission](#-mission-mandate) • [The Problem](#-the-problem) • [Products](#-the-three-products) • [Architecture](#-system-architecture) • [Verification](#-verification--safety-philosophy) • [Roadmap](#-roadmap) • [IP Policy](#-intellectual-property--access-policy)
@@ -158,21 +158,22 @@ This is an **active research and development project**. Nothing in this reposito
 
 ---
 
-## 📬 About
+## 📬 Contact & Inquiries
 
-**BLACK BASTION ASTRONAUTICS** is the Human Spaceflight Division (**JCC Campus 3**) of the **JAGANNATH_CODE_SANCTUM** ecosystem, an independent research and development effort by **Gouragopal Mohapatra**.
+**BLACK BASTION ASTRONAUTICS** is an independent deep-space bioastronautics and safety-critical flight systems research & development initiative.
 
-- GitHub: [@GOURGOPAL618](https://github.com/GOURGOPAL618)
-- Collaboration, research and mission inquiries: open an issue or reach out via the profile above.
+- **Official Inquiries:** `contact.blackbastion@gmail.com`
+- **Access Requests:** For institutional, clinical, or analog-mission collaboration inquiries, reach out via the contact address above.
 
 ---
 
 <div align="center">
 
-**BLACK BASTION ASTRONAUTICS**
+**BLACK BASTION ASTRONAUTICS**  
 *Deep-Space Bioastronautics • In-Silico Digital Twins • Closed-Loop Life Support*
 
-© Gouragopal Mohapatra. All rights reserved under the Copyright Act, 1957 (India).
+© 2026 BLACK BASTION ASTRONAUTICS. All rights reserved.
+
 
 *|| Jai Jagannath ||*
 

@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./banner.jpg" alt="BLACK BASTION ASTRONAUTICS" width="100%" />
+<img src="./Black Bastion Astronautics Logo.png" alt="BLACK BASTION ASTRONAUTICS" width="100%" />
 
 ### *Sovereign Survival at the Physiological Redline.*
 
